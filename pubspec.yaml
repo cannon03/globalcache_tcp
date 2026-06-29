@@ -1,0 +1,25 @@
+name: globalcache_tcp
+description: >-
+  Dart client for the Global Caché Unified TCP API v1.1.2 — IR, serial, relay,
+  sensor, HDMI, and AMXB network discovery for GC-100, iTach, Flex, and
+  Global Connect devices.
+version: 0.1.0
+repository: https://github.com/cannon03/dart_globalcache
+license: MIT
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+topics:
+  - globalcache
+  - itach
+  - iot
+  - smart-home
+  - tcp
+
+dependencies:
+  meta: ^1.11.0
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0
